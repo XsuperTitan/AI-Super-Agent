@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: ai-super-agent-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-ai_super_agent}
+      POSTGRES_USER: ${POSTGRES_USER:-ai_super_agent}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env on the server}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - ai_super_agent_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-ai_super_agent} -d ${POSTGRES_DB:-ai_super_agent}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  ai_super_agent_pgdata:
+

@@ -1,0 +1,177 @@
+:root {
+  color: #16211f;
+  background: #edf1ec;
+  font-family: Aptos, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 1100px;
+  background:
+    linear-gradient(90deg, rgba(23, 107, 93, 0.08) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(23, 107, 93, 0.08) 1px, transparent 1px),
+    #edf1ec;
+  background-size: 28px 28px;
+}
+
+.shell {
+  min-height: 100vh;
+}
+
+.side {
+  background: #10211f !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 84px;
+  padding: 18px;
+  color: #f1f6ef;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #b8d8c7;
+  background: #dbe8d4;
+  color: #10211f;
+  font-weight: 800;
+}
+
+.brand small {
+  display: block;
+  color: #9fb1ad;
+  margin-top: 2px;
+}
+
+.side .ant-menu {
+  background: transparent;
+  color: #d5dfdc;
+  border-inline-end: 0 !important;
+}
+
+.side .ant-menu-item-selected {
+  background: #dbe8d4 !important;
+  color: #10211f !important;
+}
+
+.topbar {
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(250, 252, 249, 0.86);
+  border-bottom: 1px solid #d6ded8;
+  padding: 0 28px;
+}
+
+.topbar h3 {
+  margin: 2px 0 0;
+}
+
+.content {
+  padding: 22px;
+}
+
+.panel {
+  border-radius: 8px;
+  border-color: #cfd9d2;
+  box-shadow: 0 12px 32px rgba(32, 55, 48, 0.08);
+}
+
+.page-grid {
+  min-height: calc(100vh - 128px);
+}
+
+.session-list {
+  margin-top: 14px;
+}
+
+.session-list .ant-list-item {
+  cursor: pointer;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.selected-row {
+  background: #e4eee6;
+}
+
+.chat-panel .ant-card-body {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 178px);
+}
+
+.messages {
+  flex: 1;
+  overflow: auto;
+  padding-right: 8px;
+}
+
+.bubble {
+  max-width: 82%;
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  border: 1px solid #d2ded5;
+  border-radius: 8px;
+  background: #fbfcf8;
+}
+
+.bubble.user {
+  margin-left: auto;
+  background: #173f37;
+  color: #f8fbf5;
+}
+
+.bubble.user .ant-typography {
+  color: #f8fbf5;
+}
+
+.bubble.assistant.live {
+  border-color: #92b6a5;
+}
+
+.chat-input {
+  width: 100%;
+  margin-top: 14px;
+}
+
+.chat-input .ant-input {
+  resize: none;
+}
+
+.toolbar {
+  margin-bottom: 14px;
+}
+
+.detail {
+  max-width: 860px;
+}
+
+.markdown-panel {
+  min-height: calc(100vh - 156px);
+}
+
+.markdown-panel .ant-card-body {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.full {
+  width: 100%;
+}
+
+.ant-card-head-title {
+  font-weight: 800;
+}
+
